@@ -163,9 +163,9 @@
     "url": "http://lomashotcentral.no-ip.info:8069",
     "icon": "https://play-lh.googleusercontent.com/Zv2I5VIii0ZK9sJ2FgPFZxynVqtcenDZkO9BUYMO-35sTExs21OsGXEj2kQQFkk2ww=w240-h480-rw",
     "slug": "lo-hot-odoo",
-    "status": "up",
+    "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.03%",
     "uptimeYear": "99.61%",
@@ -185,7 +185,8 @@
       "2026-11-02": 113,
       "2026-11-01": 71,
       "2026-11-06": 173,
-      "2026-11-05": 68
+      "2026-11-05": 68,
+      "2026-11-29": 0
     }
   }
 ]
