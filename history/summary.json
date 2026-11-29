@@ -121,16 +121,16 @@
     "url": "https://ozonotest.ddns.net/",
     "icon": "https://play-lh.googleusercontent.com/Zv2I5VIii0ZK9sJ2FgPFZxynVqtcenDZkO9BUYMO-35sTExs21OsGXEj2kQQFkk2ww=w240-h480-rw",
     "slug": "ozono-odoo",
-    "status": "down",
+    "status": "up",
     "uptime": "99.00%",
-    "uptimeDay": "90.42%",
-    "uptimeWeek": "98.63%",
-    "uptimeMonth": "99.69%",
-    "uptimeYear": "98.72%",
+    "uptimeDay": "84.32%",
+    "uptimeWeek": "97.76%",
+    "uptimeMonth": "99.48%",
+    "uptimeYear": "98.70%",
     "time": 1050,
-    "timeDay": 451,
-    "timeWeek": 575,
-    "timeMonth": 768,
+    "timeDay": 559,
+    "timeWeek": 587,
+    "timeMonth": 765,
     "timeYear": 870,
     "dailyMinutesDown": {
       "2026-01-11": 107,
@@ -155,7 +155,7 @@
       "2026-09-29": 421,
       "2026-09-28": 121,
       "2026-09-30": 22,
-      "2026-11-29": 138
+      "2026-11-29": 226
     }
   },
   {
